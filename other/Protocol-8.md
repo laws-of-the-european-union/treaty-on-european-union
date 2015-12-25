@@ -1,0 +1,5 @@
+## PROTOCOL (No 8) · RELATING TO ARTICLE 6(2) OF THE TREATY ON EUROPEAN UNION ON THE ACCESSION OF THE UNION TO THE EUROPEAN CONVENTION ON THE PROTECTION OF HUMAN RIGHTS AND FUNDAMENTAL FREEDOMS
+
+THE HIGH CONTRACTING PARTIES,
+
+HAVE AGREED UPON the following provisions, which shall be annexed to the Treaty on European Union and to the Treaty on the Functioning of the European Union:

@@ -1,0 +1,3 @@
+## Article 2 · Objectives
+
+In accordance with Article 127(1) and Article 282(2) of the Treaty on the Functioning of the European Union, the primary objective of the ESCB shall be to maintain price stability. Without prejudice to the objective of price stability, it shall support the general economic policies in the Union with a view to contributing to the achievement of the objectives of the Union as laid down in Article 3 of the Treaty on European Union. The ESCB shall act in accordance with the principle of an open market economy with free competition, favouring an efficient allocation of resources, and in compliance with the principles set out in Article 119 of the Treaty on the Functioning of the European Union.

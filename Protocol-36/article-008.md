@@ -1,0 +1,59 @@
+## Article 8
+
+Until the entry into force of the decision referred to in Article 305 of the Treaty on the Functioning of the European Union, the allocation of members of the Committee of the Regions shall be as follows:
+
+Belgium 12
+
+Bulgaria 12
+
+Czech Republic 12
+
+Denmark 9
+
+Germany 24
+
+Estonia 7
+
+Ireland 9
+
+Greece 12
+
+Spain 21
+
+France 24
+
+Croatia 9
+
+Italy 24
+
+Cyprus 6
+
+Latvia 7
+
+Lithuania 9
+
+Luxembourg 6
+
+Hungary 12
+
+Malta 5
+
+Netherlands 12
+
+Austria 12
+
+Poland 21
+
+Portugal 12
+
+Romania 15
+
+Slovenia 7
+
+Slovakia 9
+
+Finland 9
+
+Sweden 12
+
+United Kingdom 24

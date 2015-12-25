@@ -1,0 +1,7 @@
+## Article 29
+
+The Court of Justice may order that a witness or expert be heard by the judicial authority of his place of permanent residence.
+
+The order shall be sent for implementation to the competent judicial authority under conditions laid down in the Rules of Procedure. The documents drawn up in compliance with the letters rogatory shall be returned to the Court under the same conditions.
+
+The Court shall defray the expenses, without prejudice to the right to charge them, where appropriate, to the parties.

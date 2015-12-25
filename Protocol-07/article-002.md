@@ -1,0 +1,3 @@
+## Article 2
+
+The archives of the Union shall be inviolable.

@@ -1,0 +1,3 @@
+## Article 1
+
+The criterion on price stability referred to in the first indent of Article 140(1) of the Treaty on the Functioning of the European Union shall mean that a Member State has a price performance that is sustainable and an average rate of inflation, observed over a period of one year before the examination, that does not exceed by more than 1 ½ percentage points that of, at most, the three best performing Member States in terms of price stability. Inflation shall be measured by means of the consumer price index on a comparable basis taking into account differences in national definitions.

@@ -1,0 +1,5 @@
+## Article 21
+
+A case shall be brought before the Court of Justice by a written application addressed to the Registrar. The application shall contain the applicant's name and permanent address and the description of the signatory, the name of the party or names of the parties against whom the application is made, the subject-matter of the dispute, the form of order sought and a brief statement of the pleas in law on which the application is based.
+
+The application shall be accompanied, where appropriate, by the measure the annulment of which is sought or, in the circumstances referred to in Article 265 of the Treaty on the Functioning of the European Union, by documentary evidence of the date on which an institution was, in accordance with those Articles, requested to act. If the documents are not submitted with the application, the Registrar shall ask the party concerned to produce them within a reasonable period, but in that event the rights of the party shall not lapse even if such documents are produced after the time limit for bringing proceedings.

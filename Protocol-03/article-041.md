@@ -1,0 +1,3 @@
+## Article 41
+
+Where the defending party, after having been duly summoned, fails to file written submissions in defence, judgment shall be given against that party by default. An objection may be lodged against the judgment within one month of it being notified. The objection shall not have the effect of staying enforcement of the judgment by default unless the Court of Justice decides otherwise.

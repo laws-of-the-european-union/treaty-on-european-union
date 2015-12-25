@@ -1,0 +1,3 @@
+## Article 47 (ex Article 48) · Transitional provisions for the capital of the ECB
+
+In accordance with Article 29.1, each national central bank shall be assigned a weighting in the key for subscription of the ECB's capital. By way of derogation from Article 28.3, central banks of Member States with a derogation shall not pay up their subscribed capital unless the General Council, acting by a majority representing at least two thirds of the subscribed capital of the ECB and at least half of the shareholders, decides that a minimal percentage has to be paid up as a contribution to the operational costs of the ECB.

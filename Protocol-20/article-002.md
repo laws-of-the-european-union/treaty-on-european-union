@@ -1,0 +1,3 @@
+## Article 2
+
+The United Kingdom and Ireland may continue to make arrangements between themselves relating to the movement of persons between their territories ("the Common Travel Area"), while fully respecting the rights of persons referred to in Article 1, first paragraph, point (a) of this Protocol. Accordingly, as long as they maintain such arrangements, the provisions of Article 1 of this Protocol shall apply to Ireland under the same terms and conditions as for the United Kingdom. Nothing in Articles 26 and 77 of the Treaty on the Functioning of the European Union, in any other provision of that Treaty or of the Treaty on European Union or in any measure adopted under them, shall affect any such arrangements.

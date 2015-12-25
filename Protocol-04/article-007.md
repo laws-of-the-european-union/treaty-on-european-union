@@ -1,0 +1,3 @@
+## Article 7 · Independence
+
+In accordance with Article 130 of the Treaty on the Functioning of the European Union, when exercising the powers and carrying out the tasks and duties conferred upon them by the Treaties and this Statute, neither the ECB, nor a national central bank, nor any member of their decision-making bodies shall seek or take instructions from Union institutions, bodies, offices or agencies, from any government of a Member State or from any other body. The Union institutions, bodies, offices or agencies and the governments of the Member States undertake to respect this principle and not to seek to influence the members of the decision-making bodies of the ECB or of the national central banks in the performance of their tasks.
