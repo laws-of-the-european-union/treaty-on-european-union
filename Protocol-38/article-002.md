@@ -1,0 +1,3 @@
+## Article 2
+
+Nothing in the Treaty of Lisbon makes any change of any kind, for any Member State, to the extent or operation of the competence of the European Union in relation to taxation.
