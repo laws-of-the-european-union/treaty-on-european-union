@@ -1,12 +1,12 @@
 ## Article 9
 
-1. The Board of Directors shall take decisions in respect of granting finance, in particular in the form of loans and guarantees, and raising loans; it shall fix the interest rates on loans granted and the commission and other charges. It may, on the basis of a decision taken by a qualified majority, delegate some of its functions to the Management Committee. It shall determine the terms and conditions for such delegation and shall supervise its execution.
+1. The Board of Directors shall take decisions in respect of granting finance, in particular in the form of loans and guarantees, and raising loans; it shall fix the interest rates on loans granted and the commission and other charges. It may, on the basis of a decision taken by a qualified majority, delegate some of its functions to the Management Committee. It shall determine the terms and conditions for such delegation and shall supervise its execution. It shall, acting by a qualified majority, decide on the Bank's operational plan.
 
 The Board of Directors shall see that the Bank is properly run; it shall ensure that the Bank is managed in accordance with the provisions of the Treaties and of this Statute and with the general directives laid down by the Board of Governors.
 
 At the end of the financial year the Board of Directors shall submit a report to the Board of Governors and shall publish it when approved.
 
-2. The Board of Directors shall consist of twenty-nine directors and nineteen alternate directors.
+2. The Board of Directors shall consist of 28 directors and of 31 alternate directors, nominated in accordance with this paragraph.
 
 The directors shall be appointed by the Board of Governors for five years, one nominated by each Member State, and one nominated by the Commission.
 
@@ -18,17 +18,15 @@ The alternate directors shall be appointed by the Board of Governors for five ye
 
 — two alternates nominated by the Italian Republic,
 
-— two alternates nominated by the United Kingdom of Great Britain and Northern Ireland,
+— two alternates nominated by common accord of the Kingdom of Spain and the Portuguese Republic,
 
-— one alternate nominated by common accord of the Kingdom of Spain and the Portuguese Republic,
+— three alternates nominated by common accord of the Kingdom of Belgium, the Grand Duchy of Luxembourg and the Kingdom of the Netherlands,
 
-— one alternate nominated by common accord of the Kingdom of Belgium, the Grand Duchy of Luxembourg and the Kingdom of the Netherlands,
+— four alternates nominated by common accord of the Kingdom of Denmark, the Hellenic Republic, Ireland and Romania,
 
-— two alternates nominated by common accord of the Kingdom of Denmark, the Hellenic Republic, Ireland and Romania,
+— six alternates nominated by common accord of the Republic of Estonia, the Republic of Latvia, the Republic of Lithuania, the Republic of Austria, the Republic of Finland and the Kingdom of Sweden,
 
-— two alternates nominated by common accord of the Republic of Estonia, the Republic of Latvia, the Republic of Lithuania, the Republic of Austria, the Republic of Finland and the Kingdom of Sweden,
-
-— four alternates nominated by common accord of the Republic of Bulgaria, the Czech Republic, the Republic of Croatia, the Republic of Cyprus, the Republic of Hungary, the Republic of Malta, the Republic of Poland, the Republic of Slovenia and the Slovak Republic,
+— nine alternates nominated by common accord of the Republic of Bulgaria, the Czech Republic, the Republic of Croatia, the Republic of Cyprus, Hungary, the Republic of Malta, the Republic of Poland, the Republic of Slovenia and the Slovak Republic,
 
 — one alternate nominated by the Commission.
 

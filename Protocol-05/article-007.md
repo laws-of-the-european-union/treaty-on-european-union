@@ -20,6 +20,6 @@
 
 (g) exercise the other powers and functions conferred by this Statute;
 
-(h) approve the rules of procedure of the Bank.
+(h) approve, acting by a qualified majority, the Rules of Procedure of the Bank.
 
 4. Within the framework of the Treaties and this Statute, the Board of Governors shall be competent to take, acting unanimously, any decisions concerning the suspension of the operations of the Bank and, should the event arise, its liquidation.

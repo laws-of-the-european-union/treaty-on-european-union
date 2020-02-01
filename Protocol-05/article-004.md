@@ -2,61 +2,59 @@
 
 1. The capital of the Bank shall be EUR 243 284 154 500 , subscribed by the Member States as follows:
 
-Germany 39 195 022 000
+Germany 46 722 369 149
 
-France 39 195 022 000
+France 46 722 369 149
 
-Italy 39 195 022 000
+Italy 46 722 369 149
 
-United Kingdom 39 195 022 000
+Spain 28 033 421 847
 
-Spain 23 517 013 500
+Belgium 12 951 115 777
 
-Belgium 10 864 587 500
+Netherlands 12 951 115 777
 
-Netherlands 10 864 587 500
+Sweden 8 591 781 713
 
-Sweden 7 207 577 000
+Denmark 6 557 521 657
 
-Denmark 5 501 052 500
+Austria 6 428 994 386
 
-Austria 5 393 232 000
+Poland 5 980 679 827
 
-Poland 5 017 144 500
+Finland 3 693 702 498
 
-Finland 3 098 617 500
+Greece 3 512 961 713
 
-Greece 2 946 995 500
+Portugal 2 263 904 037
 
-Portugal 1 899 171 000
+Czechia 2 206 922 328
 
-Czech Republic 1 851 369 500
+Hungary 2 087 849 195
 
-Hungary 1 751 480 000
+Ireland 1 639 379 073
 
-Ireland 1 375 262 000
+Romania 1 513 926 692
 
-Romania 1 270 021 000
+Croatia 1 062 312 542
 
-Croatia 891 165 500
+Slovakia 751 236 149
 
-Slovakia 630 206 000
+Slovenia 697 455 090
 
-Slovenia 585 089 500
+Bulgaria 510 041 217
 
-Bulgaria 427 869 500
+Lithuania 437 633 208
 
-Lithuania 367 127 000
+Luxembourg 327 878 318
 
-Luxembourg 275 054 500
+Cyprus 321 508 011
 
-Cyprus 269 710 500
+Latvia 267 076 094
 
-Latvia 224 048 000
+Estonia 206 248 240
 
-Estonia 173 020 000
-
-Malta 102 665 000
+Malta 122 381 664
 
 The Member States shall be liable only up to the amount of their share of the capital subscribed and not paid up.
 

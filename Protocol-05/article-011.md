@@ -1,6 +1,6 @@
 ## Article 11
 
-1. The Management Committee shall consist of a President and eight Vice-Presidents appointed for a period of six years by the Board of Governors on a proposal from the Board of Directors. Their appointments shall be renewable.
+1. The Management Committee shall consist of a President and eight Vice-Presidents appointed for a period of six years by the Board of Governors, acting by a qualified majority, on a proposal from the Board of Directors, acting by a qualified majority.
 
 The Board of Governors, acting unanimously, may vary the number of members on the Management Committee.
 
