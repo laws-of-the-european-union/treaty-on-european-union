@@ -22,11 +22,13 @@ The alternate directors shall be appointed by the Board of Governors for five ye
 
 — three alternates nominated by common accord of the Kingdom of Belgium, the Grand Duchy of Luxembourg and the Kingdom of the Netherlands,
 
+— three alternates nominated by common accord of the Republic of Croatia, Hungary and the Republic of Poland,
+
 — four alternates nominated by common accord of the Kingdom of Denmark, the Hellenic Republic, Ireland and Romania,
 
 — six alternates nominated by common accord of the Republic of Estonia, the Republic of Latvia, the Republic of Lithuania, the Republic of Austria, the Republic of Finland and the Kingdom of Sweden,
 
-— nine alternates nominated by common accord of the Republic of Bulgaria, the Czech Republic, the Republic of Croatia, the Republic of Cyprus, Hungary, the Republic of Malta, the Republic of Poland, the Republic of Slovenia and the Slovak Republic,
+— six alternates nominated by common accord of the Republic of Bulgaria, the Czech Republic, the Republic of Cyprus, the Republic of Malta, the Republic of Slovenia and the Slovak Republic,
 
 — one alternate nominated by the Commission.
 

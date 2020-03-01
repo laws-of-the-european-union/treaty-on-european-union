@@ -1,6 +1,6 @@
 ## Article 4
 
-1. The capital of the Bank shall be EUR 243 284 154 500 , subscribed by the Member States as follows:
+1. The capital of the Bank shall be EUR 248 795 606 881 , subscribed by the Member States as follows:
 
 Germany 46 722 369 149
 
@@ -20,7 +20,7 @@ Denmark 6 557 521 657
 
 Austria 6 428 994 386
 
-Poland 5 980 679 827
+Poland 11 366 679 827
 
 Finland 3 693 702 498
 
@@ -34,7 +34,7 @@ Hungary 2 087 849 195
 
 Ireland 1 639 379 073
 
-Romania 1 513 926 692
+Romania 1 639 379 073
 
 Croatia 1 062 312 542
 
