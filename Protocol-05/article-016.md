@@ -12,7 +12,7 @@ Furthermore, in accordance with the principles established by the Board of Gover
 
 4. The Bank may guarantee loans contracted by public or private undertakings or other bodies for the purpose of carrying out projects provided for in Article 309 of the Treaty on the Functioning of the European Union.
 
-5. The aggregate amount outstanding at any time of loans and guarantees granted by the Bank shall not exceed 250 % of its subscribed capital, reserves, non-allocated provisions and profit and loss account surplus. The latter aggregate amount shall be reduced by an amount equal to the amount subscribed (whether or not paid in) for any equity participation of the Bank.
+5. The aggregate amount outstanding at any time of loans and guarantees granted by the Bank shall not exceed a maximum ratio in respect of its subscribed capital, reserves, non-allocated provisions and profit and loss account surplus to be established by the Board of Governors acting unanimously. The latter aggregate amount shall be reduced by an amount equal to the amount subscribed (whether or not paid in) for any equity participation of the Bank.
 
 The amount of the Bank's disbursed equity participations shall not exceed at any time an amount corresponding to the total of its paid-in subscribed capital, reserves, non-allocated provisions and profit and loss account surplus.
 
